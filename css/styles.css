@@ -1,0 +1,50 @@
+html {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    display:block;
+    justify-content: center;
+    align-items: center; 
+}
+
+#results {
+    background-color: rgb(224, 224, 224);
+    font-weight: bold;
+    border-style: solid; 
+    padding: 15px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 5px;
+}
+
+#wins {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#playAgain {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 5px;
+}
